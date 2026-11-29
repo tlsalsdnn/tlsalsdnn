@@ -1,5 +1,10 @@
 ## Hi there 👋
+평범한 컴공 학부생
 
+* 한국외국어대학교 컴퓨터공학부 재학
+* 🌱 현재 공부중인 것들: __C++, python, java, HTML/CSS/javascript__
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=tlsalsdnn)
 <!--
 **tlsalsdnn/tlsalsdnn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
