@@ -5,6 +5,8 @@
 * 🌱 현재 공부중인 것들: __C++, python, java, HTML/CSS/javascript__
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=tlsalsdnn)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=tlsalsdnn&layout=compact)
+
 <!--
 **tlsalsdnn/tlsalsdnn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
